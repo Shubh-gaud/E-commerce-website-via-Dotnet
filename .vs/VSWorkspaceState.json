@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\dotnet-react-ecommerce-app-master",
+    "\\dotnet-react-ecommerce-app-master\\backend",
+    "\\dotnet-react-ecommerce-app-master\\backend\\Controllers",
+    "\\dotnet-react-ecommerce-app-master\\backend\\Data",
+    "\\dotnet-react-ecommerce-app-master\\backend\\Middleware",
+    "\\dotnet-react-ecommerce-app-master\\backend\\Models",
+    "\\dotnet-react-ecommerce-app-master\\backend\\Utils"
+  ],
+  "SelectedNode": "\\dotnet-react-ecommerce-app-master\\backend\\Controllers\\AuthController.cs",
+  "PreviewInSolutionExplorer": false
+}

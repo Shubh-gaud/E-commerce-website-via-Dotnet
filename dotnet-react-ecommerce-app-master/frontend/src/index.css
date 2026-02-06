@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  min-height: 100vh;
+  margin: 0;
+  background: #fff;
+  color: #111;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-semibold hover:bg-accent-dark transition-colors duration-200 shadow-none border-none;
+  }
+  .btn-secondary {
+    @apply bg-white text-accent border border-gray-200 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors duration-200 shadow-none;
+  }
+  .container-custom {
+    @apply max-w-2xl mx-auto px-4;
+  }
+  .section-padding {
+    @apply py-12;
+  }
+}
